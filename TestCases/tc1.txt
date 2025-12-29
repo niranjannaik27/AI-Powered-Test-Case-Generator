@@ -1,0 +1,13 @@
+Project: Banking App – Fund Transfer Module Version: 1.0
+
+1. Functional Requirements
+
+REQ-001 (Basic Transfer): The system shall allow a user to transfer funds to a registered beneficiary using a valid account number.
+
+REQ-002 (Minimum Limit): The minimum transfer amount per transaction is $1. The system shall show an error if the amount is less than $1.
+
+REQ-003 (Maximum Limit): The maximum transfer amount per transaction is $10,000. The system shall prevent transactions exceeding this amount.
+
+REQ-004 (Balance Check): The system must validate that the user has sufficient funds. If the transfer amount exceeds the available balance, show error: "Insufficient Funds".
+
+REQ-005 (Success): Upon successful transfer, the system shall generate a Transaction ID and display a "Transfer Successful" confirmation screen
