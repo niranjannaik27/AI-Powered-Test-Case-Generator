@@ -354,7 +354,4 @@ ISC
 
 Built with Node.js, Express, Supabase, and Google Gemini AI.
 
-=======
-# AI-Powered-Test-Case-Generator
-An AI-powered RAG system built with Node.js &amp; Express that converts PDF requirement documents into structured test cases. Using ChromaDB for semantic retrieval and Google Gemini AI for generation, it creates positive and negative scenarios, stores results in Supabase, and provides a frontend with CSV exports for TestRail reducing manual QA effort.
->>>>>>> 1544d33279dc9b1ce03a938b0abee2ac297b93aa
+
